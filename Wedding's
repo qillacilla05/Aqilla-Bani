@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pernikahan Bani & Aqilla</title>
+    <style>
+        body {
+            font-family: "Georgia", serif;
+            margin: 0;
+            background: #f7f1f6;
+            color: #4a3f46;
+        }
+
+        header {
+            position: relative;
+            width: 100%;
+            height: 90vh;
+            background: url('IMG_0556.jpeg') center/cover no-repeat;
+        }
+
+        .overlay {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: rgba(60, 40, 55, 0.45);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        .names {
+            font-size: 42px;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .date {
+            font-size: 20px;
+            letter-spacing: 2px;
+        }
+
+        .section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 28px;
+            color: #743d63;
+            margin-bottom: 15px;
+        }
+
+        .countdown-box {
+            font-size: 26px;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+
+        .gallery img {
+            width: 90%;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            max-width: 500px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+        }
+
+        .gift-box, .form-box {
+            background: white;
+            padding: 20px;
+            width: 90%;
+            max-width: 500px;
+            margin: auto;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+
+        .map iframe {
+            width: 90%;
+            height: 300px;
+            border-radius: 10px;
+            border: 0;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="overlay">
+        <div class="names">Bani & Aqilla</div>
+        <div class="date">22 Desember 2025</div>
+    </div>
+</header>
+
+<div class="section">
+    <h2>QS. Ar-Rum : 21</h2>
+    <p><i>“Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan untukmu pasangan-pasangan dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang...”</i></p>
+</div>
+
+<div class="section">
+    <h2>Hitung Mundur Pernikahan</h2>
+    <div id="countdown" class="countdown-box">Loading...</div>
+
+    <script>
+        var eventDate = new Date("December 22, 2025 08:00:00").getTime();
+        setInterval(function() {
+            var now = new Date().getTime();
+            var diff = eventDate - now;
+
+            var days = Math.floor(diff / (1000*60*60*24));
+            var hours = Math.floor((diff % (1000*60*60*24))/(1000*60*60));
+            var minutes = Math.floor((diff % (1000*60*60))/(1000*60));
+            var seconds = Math.floor((diff % (1000*60))/1000);
+
+            document.getElementById("countdown").innerHTML =
+                days + " Hari " + hours + " Jam " + minutes + " Menit " + seconds + " Detik";
+
+        }, 1000);
+    </script>
+</div>
+
+<div class="section">
+    <h2>Lokasi Acara</h2>
+    <p>Aula Desa Cipakat, Kecamatan Singaparna, Kabupaten Tasikmalaya</p>
+
+    <div class="map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63342!2d108.107!3d-7.334!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e659f364d14!2sSingaparna!5e0!3m2!1sid!2sid!4v1700000000000"></iframe>
+    </div>
+</div>
+
+<div class="section">
+    <h2>Galeri Foto</h2>
+    <div class="gallery">
+        <img src="IMG_0556.jpeg">
+        <img src="IMG_0561.jpeg">
+        <img src="IMG_0552.jpeg">
+    </div>
+</div>
+
+<div class="section">
+    <h2>Wedding Gift</h2>
+    <div class="gift-box">
+        <p>Terima kasih atas doa dan restu yang diberikan.</p>
+        <p>Bagi yang ingin berbagi tanda kasih, dapat mengirimkan hadiah melalui:</p>
+        <p><b>BANK BCA</b><br>No. Rek: <i>isi nanti</i><br>a.n <b>Aqilla Sekar Febrianti Arief</b></p>
+    </div>
+</div>
+
+<div class="section">
+    <h2>Buku Tamu</h2>
+    <div class="form-box">
+        <p>Silakan isi buku tamu melalui tombol berikut:</p>
+        <a href="#" style="font-size:18px; color:#743d63; font-weight:bold;">Isi Buku Tamu</a>
+    </div>
+</div>
+
+<div class="section">
+    <p>Terima kasih telah menjadi bagian dari hari bahagia kami.</p>
+    <p><b>Bani & Aqilla</b></p>
+</div>
+
+</body>
+</html>
